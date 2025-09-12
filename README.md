@@ -1,1 +1,1 @@
-JavaScript is amazing
+This is my fundamentals in javascript project on ALX
