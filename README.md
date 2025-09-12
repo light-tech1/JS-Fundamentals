@@ -1,1 +1,1 @@
-Javascript is amazing
+JavaScript is amazing
